@@ -1,0 +1,17 @@
+
+{
+  "manifest_version": 3,
+  "name": "金属追踪 Pro",
+  "version": "1.2.0",
+  "description": "实时追踪国际金银铜铝指数，集成周布林线分析。",
+  "permissions": [
+    "notifications",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "index.html"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval' https://esm.sh https://cdn.tailwindcss.com; object-src 'self';"
+  }
+}
